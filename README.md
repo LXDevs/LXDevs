@@ -59,9 +59,9 @@ Central de atendimento e automação: todas as conversas numa só caixa de entra
 
 <br>
 
-### Site PEM – Escola de Lutas · *projeto para cliente*
+### Site PEM — Pablo Eduardo Madureira - Escola de Lutas · *projeto para cliente*
 
-<img src="assets/pem.jpg" alt="Site da PEM – Escola de Lutas" width="100%">
+<img src="assets/pem-madureira.png" alt="PEM — Pablo Eduardo Madureira - Escola de Lutas" width="100%">
 
 Landing page para uma academia de artes marciais, com grade de horários interativa, apresentação dos professores e inscrição direto pelo WhatsApp.
 
